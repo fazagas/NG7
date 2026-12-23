@@ -1,1 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Подтверждение</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 30px;
+    max-width: 600px;
+    animation: appear 1.2s ease;
+}
+
+h1 {
+    font-size: clamp(28px, 6vw, 45px);
+    margin-bottom: 40px;
+    text-shadow: 0 0 15px #00c6ff;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 15px 45px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yes {
+    background: #00c853;
+    color: white;
+}
+
+.no {
+    background: #e53935;
+    color: white;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Может не надо.</h1>
+
+    <div class="buttons">
+
+        <button class="yes"
+        onclick="window.location.href='https://fazagas.github.io/NG7/'">
+            ДАЛЬШЕ
+        </button>
+
+        <button class="no"
+        onclick="window.location.href='https://fazagas.github.io/NG1/'">
+            ВЕРНУТЬСЯ
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
